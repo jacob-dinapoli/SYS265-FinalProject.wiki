@@ -1,6 +1,6 @@
 [OpnSense](https://opnsense.org) is an Open Source Firewall and routing software, which is easy to use and build on all platforms. This software includes most of the features available in expensive and commercial firewalls, which brings a rich feature set of commercial offerings with the benefit of open and verifiable sources. Some features include forward caching proxy's, traffic shaping, and intrusion detection and easy OpenVPN setup. In the configuration below we will provide routing services between a Local Area Network and Wide Area Network within the VSphere environment. 
 
-* First Step: Edit Settings 
+* First Step: Edit Settings on FW01
      * Make sure the Network Adapter 1 is set to the WAN. 
      * Make sure the Network Adapter 2 is set to the LAN. 
 * Second Step: Assign Interfaces
