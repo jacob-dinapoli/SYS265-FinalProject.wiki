@@ -1,6 +1,6 @@
 ## Welcome to the SYS265-FinalProject wiki!
 
-An IP table can be found [[here]].
+Sorted IP tables can be found [[here]].
 
 # Recorded milestones:
 
