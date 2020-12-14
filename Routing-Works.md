@@ -1,4 +1,4 @@
-[OpnSense](https://opnsense.org) is an Open Source Firewall and routing software, which is easy to use and build on all platforms. This software includes most of the features available in expensive and commercial firewalls, which brings a rich feature set of commercial offerings with the benefit of open and verifiable sources. Some features include forward caching proxy's, traffic shaping, and intrusion detection and easy OpenVPN setup. In the configuration below we will provide routing services between a Local Area Network and Wide Area Network within the VSphere environment. 
+[OpnSense](https://opnsense.org) is an Open Source Firewall and routing software, which is easy to use and build on all platforms. This software includes most of the features available in expensive and commercial firewalls, which brings a rich feature set of commercial offerings with the benefit of open and verifiable sources. Some features include forward caching proxy's, traffic shaping, and intrusion detection and easy OpenVPN setup. In the configuration below we will provide routing services between a Local Area Network and Wide Area Network within the vSphere environment. 
 
 * Edit Settings on FW01
   * Make sure the Network Adapter 1 is set to the WAN. 
@@ -21,8 +21,8 @@
   * Press <ENTER> to bypass the IPv6 configuration. 
   * Respond NO to revert to HTTP as the web GUI protocol. 
   * This will use a secure https. 
-* Fourth Step: Configure LANs Interface
-  * Select 2 to set Interface Ip address. 
+* Configure the LAN Interface
+  * Select 2 to set Interface IP address. 
   * Select 1 to pick the LAN interface. 
   * Do not use DHCP to configure the WAN IPv4 address. 
   * Enter the new LAN Ipv4 address: this will be 172.16.1.2 
