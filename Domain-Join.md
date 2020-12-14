@@ -10,6 +10,7 @@ On AD01:
 * When the system is done rebooting, login and type `powershell` into the command line to enter a PS Shell
   * Install the Active Directory and Domain Services with `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
   * Install the domain Forest with `Install-ADDSForrest -DomainName cheese.local`, where "cheese.local" is the name you want your domain to have
+* You should be able to log into the domain now
 
 On Windows systems:
 * Open a PowerShell session as an administrator
@@ -19,6 +20,8 @@ On Windows systems:
 
 On CentOS systems:
 * When using `nmtui` to edit the network settings, set the search domain to "cheese.local"
+* Remember to set the hostname and restart the system
 
 On Ubuntu systems:
 * When editing the ".yaml" file under _etc/netplan/_ and configuring the network, add `search: cheese.local` under the "namespaces" category
+* Change the name of the system with `hostnamectl` and restart
