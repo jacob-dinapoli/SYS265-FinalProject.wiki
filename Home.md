@@ -1,6 +1,8 @@
- ## Welcome to the SYS265-FinalProject wiki!
+## Welcome to the SYS265-FinalProject wiki!
 
-This will be our recorded milestones:
+An IP table can be found [[here]].
+
+# This will be our recorded milestones:
 
 * [[Milestone 1]]
 * [[Milestone 2]]
