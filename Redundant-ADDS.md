@@ -9,8 +9,7 @@ On MGMT01:
 
 On AD02:
 * Repeat the process of setting up the network, but this time add the system to the domain
-* Install Active Directory and Domain Services with PowerShell again, but don't install the forest
 
 On MGMT01:
 * Repeat the process of adding AD02 to the list of managed servers and adding the roles and features
-  * When prompted, promote AD02 to the domain controller.
+  * When prompted, promote AD02 to domain controller, but do not create a new forest
