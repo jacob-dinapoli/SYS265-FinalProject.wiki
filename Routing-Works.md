@@ -32,4 +32,4 @@
      * Press <ENTER> to bypass the IPv6 configuration. 
      * Put no for the DHCP server on LAN. 
      * Respond NO to revert to HTTP as the web GUI protocol. 
-* Routing is set for fw01 :)
+* Routing is set for FW01 
