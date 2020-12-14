@@ -42,4 +42,5 @@
     * Set the preferred DNS servers to `172.16.1.7` and `172.16.1.6`
   * Post establishing the domain
     * Make sure the device is joined to the domain
+* Set the hostnames and reboot
 * Each system should be able to talk to one another and the internet
