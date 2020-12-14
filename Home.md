@@ -2,7 +2,7 @@
 
 An IP table can be found [[here]].
 
-# This will be our recorded milestones:
+# Recorded milestones:
 
 * [[Milestone 1]]
 * [[Milestone 2]]
