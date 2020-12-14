@@ -8,4 +8,6 @@ AD01 via MGMT01:
 # DNS Forward and Reverse Lookup Zones
 Still on MGMT01:
 * Right click AD01 again and go to "DNS Manager"
-  * Add a Reverse Lookup 👍 Zone
+  * Add a Reverse Lookup Zone for the network 
+  * Click on the domain under "Forward Lookup Zones" and add `A or AAAA (Host)` records for every machine in the system
+    * Check the box to "add an associated PTR record" for the host records you are creating
