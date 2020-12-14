@@ -3,4 +3,4 @@ For the first Milestone our team configured the routing protocols, create new do
 * [[Routing Works]]
 * [[Domain Join]]
 * [[Redundant ADDS]]
-* [[Creation of Domain Users]]
+* [[Creation of Domain Users and DNS]]
