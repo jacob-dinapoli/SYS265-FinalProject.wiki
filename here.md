@@ -16,5 +16,5 @@
 | wks01-04    | 172.16.1.11 |
 | wks02-04    | 172.16.1.10 |
 
-[[Alphabetically sorted table]]
-[[Numerically sorted table]]
+- [[Alphabetically sorted table]]
+- [[Numerically sorted table]]
