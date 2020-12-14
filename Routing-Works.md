@@ -33,3 +33,7 @@
      * Put no for the DHCP server on LAN. 
      * Respond NO to revert to HTTP as the web GUI protocol. 
 * Routing is set for FW01 
+
+# Routing for all other systems
+* Make sure the device is connected to the LAN interface via the external VM settings.
+* When configuring the network settings:
