@@ -6,3 +6,10 @@ On MGMT01:
   * Default through the rest and install the features
 * Looking at the Server Manager home screen again, click on the "Manage" tab again and "Add Servers"
   * Enter "ad01" into the search, select it, and add it to the list of managed servers
+
+On AD02:
+* Repeat the process of setting up the network, but this time add the system to the domain
+* Install Active Directory and Domain Services with PowerShell again, but don't install the forest
+
+On MGMT01:
+* Repeat the process of adding AD02 to the list of managed servers
