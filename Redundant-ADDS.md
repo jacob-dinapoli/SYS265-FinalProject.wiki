@@ -13,4 +13,4 @@ On AD02:
 
 On MGMT01:
 * Repeat the process of adding AD02 to the list of managed servers and adding the roles and features
-  * When prompted, add AD02 to the current domain instead of promoting it to the domain controller.
+  * When prompted, promote AD02 to the domain controller.
