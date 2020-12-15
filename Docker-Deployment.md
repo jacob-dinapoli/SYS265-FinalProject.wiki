@@ -22,3 +22,11 @@ On DOCKER01:
     * Note: default root directory is _var/lib/docker_
 * Install the docker compose package 
   * `apt install docker-compose -y`
+
+### Installing Wordpress
+* Create a new directory for the wordpress project (ex: /home/deployer/cheese_wp)
+* Edit _/etc/default/docker_
+  * Uncomment line `#DOCER_OPTS="--dns 8.8.8.8 --dns 8.8.4.4"` and add `--iptables=false` inside the quotation marks
+* Install the `mysql-server` package
+* Create "docker-compose.yml" within your wordpress directory and make it look like this screenshot
+![image](https://github.com/jacob-dinapoli/SYS265-FinalProject/raw/main/docker-compose.yml.PNG)
