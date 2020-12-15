@@ -16,5 +16,9 @@ On DOCKER01:
   * Install docker with `apt install docker-ce -y`
   * Check docker is working with `systemctl status docker`
 * Enable docker commands without sudo
-  * `usermod -aG docker [USER]`
-  * Double check 
+  * `usermod -aG docker root`
+  * Double check root user is in the docker group with `id -nG`
+  * Type `docker info` to get information about your docker containers
+    * Note: default root directory is _var/lib/docker_
+* Install the docker compose package 
+  * `apt install docker-compose -y`
