@@ -9,3 +9,7 @@
 * Click OK
 * Back on the Management window, Enforce the GPO and make sure Domain Users are in the groups
 * run `gpupdate` on the effected systems to enable the change
+## WKS Desktop & Home Dir push to DFS
+*
+## RDP enable
+*
