@@ -3,7 +3,7 @@
 | 1. ADDS/Redundancy | Shut down the opposing to see if it still runs | For ADDS is to retain | ADDS retained | Pass |
 | 2. DHCP/Redundancy | None | For it to work | Doesn't work | Fail |
 | 3. Ansible for all linux boxes |  |  |  |  |
-| 4. Util has ansible downloaded software |  |  |  |  |
+| 4. Util has ansible downloaded software | Check Comps. & Users window for joined boxes | Have all listed there | All listed present | Pass |
 | 5. MGMT1, AD1/2, WKS1/2, DFS1/2 on domain workstations |  |  |  |  |
 | 6. AD Sec. Admins group |  |  |  |  |
 | 7. Docker up | Open web interface on MGMT | To access the web interface | Was able to access the web page | Pass |
