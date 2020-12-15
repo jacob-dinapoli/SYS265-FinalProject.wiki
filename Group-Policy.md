@@ -10,6 +10,18 @@
 * Back on the Management window, Enforce the GPO and make sure Domain Users are in the groups
 * run `gpupdate` on the effected systems to enable the change
 ## WKS Desktop & Home Dir push to DFS
-*
+* Launch _gpmc.msc_ from the search bar
+* Right click and create a new domain GPO
+  * Name it and click "OK"
+* Right click the policy and edit it
+  * Under "User Configuration" go to "Policies" → "Windows Settings" → "Folder Redirection"
+  * Right click "AppData(Roaming)" and choose "Properties"
+    * Set the Target to "Basic"
+    * Target folder location → Create a folder for each issuer
+    * Root path: \\cheese.local\dfsshare1\SYS265
+    * Click "apply" and "ok"
+  * Under "Computer Configuration" → "Policies" → "Administrative Templates": "System" → "User Profiles", find where it says "Set roaming profile path for all users logging into this computer"
+    * Double-click and enable it
+    * Path for user profiles: \\cheese.local\UserProfiles$\%Username%
 ## RDP enable
 *
