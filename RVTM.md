@@ -2,7 +2,7 @@
 | ----------- | ---------- | ---------- | ---------- | ---------- |
 | 1. ADDS/Redundancy |  |  |  |  |
 | 2. DHCP/Redundancy | None | For it to work | Doesn't work | Fail |
-| 3. Ansible |  |  |  |  |
+| 3. Ansible for all linux boxes |  |  |  |  |
 | 4. Util has ansible downloaded software |  |  |  |  |
 | 5. MGMT1, AD1/2, WKS1/2, DFS1/2 on domain workstations |  |  |  |  |
 | 6. AD Sec. Admins group |  |  |  |  |
