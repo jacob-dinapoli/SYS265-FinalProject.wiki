@@ -25,3 +25,10 @@
     * Path for user profiles: \\cheese.local\UserProfiles$\%Username%
 ## RDP enable
 *
+## Linux Admin Group Sudoers
+* On MGMT add a group and user to the group via AD Comps. and Users. window
+* Open desired linux box and open the file `sudo nano /etc/sudoers`
+* Add `%[domain]/[groupname] ALL=(ALL) ALL` to the end of the file
+* Use `exit` till login is prompted
+* log in via `[domain]\[user in group]` and enter the password
+* If done correctly, the user should be able to sudo
