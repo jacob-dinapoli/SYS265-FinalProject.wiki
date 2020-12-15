@@ -3,7 +3,7 @@
 | 1. ADDS/Redundancy | Shut down the opposing to see if it still runs | For ADDS is to retain | ADDS retained | Pass |
 | 2. DHCP/Redundancy | None | For it to work | Doesn't work | Fail |
 | 3. Ansible for all linux boxes | Check ansible controller nodes | Linux boxes are listed in nodes |  |  |
-| 4. Util has ansible downloaded software | Show the software in action | Software works |  |  |
+| 4. Util has ansible downloaded software | Show the software in action | Software works | Downloaded Firefox onto the util01 machine with ansible | Pass |
 | 5. MGMT1, AD1/2, WKS1/2, DFS1/2 on domain workstations | Check Comps. & Users window for joined boxes | Have all listed there | All listed present | Pass |
 | 6. AD Sec. Admins group | Show that there is a Sec. Admin  | SSH to a linux box without sudo |  |  |
 | 7. Docker up | Open web interface on MGMT | To access the web interface | Was able to access the web page | Pass |
