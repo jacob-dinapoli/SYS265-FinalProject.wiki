@@ -11,8 +11,20 @@ Systems Administration 1 featured a very short introduction to Automation of Lin
 * usermod -aG wheel deployer
 
 ### Installing Ansible
-* Type the following commands on controller:
+Type the following commands on controller:
 
-   # sudo apt-add-repository ppa:ansible/ansible
-   # sudo apt-get update
+    # sudo apt-add-repository ppa:ansible/ansible
+    # sudo apt-get update
+    # sudo apt-get install sshpass ansible -y
+    # sudo apt-get install python-pip python-setuptools -y
+    # sudo pip install wheel pywinrm pywinrm[kerberos]
+
+As the deployer user on controller, create an RSA keypair with a passphrase protected private key and using ssh-copy-id, then add deployer@controller's public key to the deployer accounts on ansible1 and ansible2.
+
+    # eval $(ssh-agent)
+    # ssh-add -t 14400
+    # ssh 172.16.1.10
+    # ssh 172.16.1.11
+
+
 
