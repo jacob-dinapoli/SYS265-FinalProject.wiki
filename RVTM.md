@@ -1,6 +1,6 @@
 | Requirement | Test | Expected Results | Actual Results | Pass/Fail? |
 | ----------- | ---------- | ---------- | ---------- | ---------- |
-| 1. ADDS/Redundancy |  |  |  |  |
+| 1. ADDS/Redundancy | Shut down the opposing to see if it still runs | For ADDS is to retain | ADDS retained | Pass |
 | 2. DHCP/Redundancy | None | For it to work | Doesn't work | Fail |
 | 3. Ansible for all linux boxes |  |  |  |  |
 | 4. Util has ansible downloaded software |  |  |  |  |
