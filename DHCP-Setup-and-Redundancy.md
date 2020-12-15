@@ -7,3 +7,6 @@ On DHCP01:
   * edit the _dhcp.config_ file located in _etc/dhcp/_ (it's empty by default) and enter the following information
     * ![image](https://github.com/jacob-dinapoli/SYS265-FinalProject/raw/main/dhcp.conf.PNG)
   * start and enable the dhcp service
+
+On DHCP02:
+* Do everything you did on DHCP01, except set the range to `172.16.1.201 172.16.1.250`
