@@ -1,7 +1,7 @@
 ## Welcome to the SYS265-FinalProject wiki!
 
-Sorted IP tables can be found [[here]].
-[[RVTM]]
+- Sorted IP tables can be found [[here]].
+- [[RVTM]]
 
 # Recorded milestones:
 
