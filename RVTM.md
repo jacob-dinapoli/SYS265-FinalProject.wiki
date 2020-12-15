@@ -6,7 +6,7 @@
 | 4. Util has ansible downloaded software |  |  |  |  |
 | 5. MGMT1, AD1/2, WKS1/2, DFS1/2 on domain workstations |  |  |  |  |
 | 6. AD Sec. Admins group |  |  |  |  |
-| 7. Docker up |  |  |  |  |
+| 7. Docker up | Open web interface on MGMT | To access the web interface | Was able to access the web page | Pass |
 | 8. GP to allow WK1 RDP to WK2 |  |  |  |  |
 | 9. GP wallpaper force |  |  |  |  |
 | 10. WK1/2 DFS profiles & home dir |  |  |  |  |
