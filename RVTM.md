@@ -9,8 +9,8 @@
 | 7. Docker up | Open web interface on MGMT | To access the web interface | Was able to access the web page | Pass |
 | 8. GP to allow WK1 RDP to WK2 | Test the RDP capability | Should be able to RDP |  |  |
 | 9. GP wallpaper force | Show the policy is present | Policy is present |  |  |
-| 10. WK1/2 DFS profiles & home dir |  |  |  |  |
-| 11. Ansible install APT package |  |  |  |  |
-| 12. Ansible install yum package |  |  |  |  |
-| 13. Ansible user creation on local linux |  |  |  |  |
-| 14. Ansible create windows domain admin user |  |  |  |  |
+| 10. WK1/2 DFS profiles & home dir | Show backed-up dirs | Dirs in backup forlder |  |  |
+| 11. Ansible install APT package | Test Ubuntu download | Ubuntu download downloads |  |  |
+| 12. Ansible install yum package | Test centos download | Centos download downloads |  |  |
+| 13. Ansible user creation on local linux | Create linux user via ansible | Linux user is created |  |  |
+| 14. Ansible create windows domain admin user | Create Windows domain admin user | Admin user created |  |  |
