@@ -1,5 +1,6 @@
 On DHCP01:
 * Configure the network with the proper IP, gateway, DNS servers, search domain, and hostname
+* Use `realm join --user=administraor cheese.local` to join the domain properly, and `realm list` to make sure you're joined
 * Install and configure DCHP
   * run `yum update -y` to bring all packages up to date
   * `yum install dhcp -y` to install the package
