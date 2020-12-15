@@ -2,7 +2,7 @@ Systems Administration 1 featured a very short introduction to Automation of Lin
 
 ### Controller (mgmt02)
 * Create the sudo user controller
-* adduser controller
+* `adduser controller`
 * usermod -aG sudo controller
 
 ### Deployers (dhcp01 and dhcp02)
