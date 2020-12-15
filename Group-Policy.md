@@ -24,7 +24,11 @@
     * Double-click and enable it
     * Path for user profiles: \\cheese.local\UserProfiles$\%Username%
 ## RDP enable
-*
+* In the GP Management window add a new GPO for RDP
+* In the editor browse to: Computer Configuration >> Administrative Templates >> Windows Components >> Remote Desktop Services >> Remote Desktop Session Host >> Connections
+* Enable the connections GPO and then apply 
+* Enforce the GPO after and update the GP on the wks' 
+* RDP to the other to test
 ## Linux Admin Group Sudoers
 * On MGMT add a group and user to the group via AD Comps. and Users. window
 * Open desired linux box and open the file `sudo nano /etc/sudoers`
