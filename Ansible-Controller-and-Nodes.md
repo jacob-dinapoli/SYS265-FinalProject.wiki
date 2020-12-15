@@ -13,6 +13,6 @@ Systems Administration 1 featured a very short introduction to Automation of Lin
 ### Installing Ansible
 * Type the following commands on controller:
 
-    sudo apt-add-repository ppa:ansible/ansible
-    sudo apt-get update
+   # sudo apt-add-repository ppa:ansible/ansible
+   # sudo apt-get update
 
