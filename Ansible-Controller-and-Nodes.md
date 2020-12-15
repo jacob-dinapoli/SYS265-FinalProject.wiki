@@ -26,5 +26,21 @@ As the deployer user on controller, create an RSA keypair with a passphrase prot
     # `ssh 172.16.1.10`
     # `ssh 172.16.1.11`
 
+### Install Windows Users
+I ran into problems with this one, but I created a ansible playbook which is below.
+
+    - name: Ensure user bob is present
+      ansible.windows.win_user:
+        name: bob
+        password: Badpassword123!
+        state: present
+        groups:
+          - Users
+
+    - name: Ensure user bob is absent
+       ansible.windows.win_user:
+         name: bob
+         state: absent
+
 
 
