@@ -4,5 +4,5 @@ On DHCP01:
   * run `yum update -y` to bring all packages up to date
   * `yum install dhcp -y` to install the package
   * edit the _dhcp.config_ file located in _etc/dhcp/_ (it's empty by default) and enter the following information
-    * !image(https://github.com/jacob-dinapoli/SYS265-FinalProject/raw/main/dhcp.conf.PNG)
+    * ![image](https://github.com/jacob-dinapoli/SYS265-FinalProject/raw/main/dhcp.conf.PNG)
   * start and enable the dhcp service
