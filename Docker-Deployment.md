@@ -30,3 +30,12 @@ On DOCKER01:
 * Install the `mysql-server` package
 * Create "docker-compose.yml" within your wordpress directory and make it look like this screenshot
 ![image](https://github.com/jacob-dinapoli/SYS265-FinalProject/raw/main/docker-compose.yml.PNG)
+* Create the "wordpress" database in mysql
+  * `sudo mysql -u root -p`
+  * `create database wordpress;` where "wordpress" can be any name for the database
+  * Other helpful commands: `show databases;` `docker-compose down -v` 
+* Make sure ports 8000/tcp and 80/tcp are enabled through your firewall permanently
+* Reload firewall and restart docker server 
+* Start a docker shell in the background for the wordpress database with `docker-compose up -d`
+* Use a one of the WKS machines to browse to "http://docker01-cheese:8000/" 
+  * Go through the setup wizard to create the wordpress page
