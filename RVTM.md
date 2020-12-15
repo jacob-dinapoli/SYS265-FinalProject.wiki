@@ -13,4 +13,4 @@
 | 11. Ansible install APT package | Test Ubuntu download | Ubuntu download downloads | The playbook worked, but it was not able to send to the deployers | Fail |
 | 12. Ansible install yum package | Test centos download | Centos download downloads | Kept getting error within the playbook | Fail |
 | 13. Ansible user creation on local linux | Create linux user via ansible | Linux user is created | Was able to create a new user with ansible on dhcp01 called _newuser_ | pass |
-| 14. Ansible create windows domain admin user | Create Windows domain admin user | Admin user created |  |  |
+| 14. Ansible create windows domain admin user | Create Windows domain admin user | Admin user created | Cannot get ansible to create new windows domain user. | Fail |
