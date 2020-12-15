@@ -8,7 +8,7 @@
 | 6. AD Sec. Admins group | Show that there is a Sec. Admin  | SSH to a linux box without sudo |  |  |
 | 7. Docker up | Open web interface on MGMT | To access the web interface | Was able to access the web page | Pass |
 | 8. GP to allow WK1 RDP to WK2 | Test the RDP capability | Should be able to RDP |  |  |
-| 9. GP wallpaper force | Show the policy is present | Policy is present |  |  |
+| 9. GP wallpaper force | Show the policy is present | Policy is present | Policy is made and present | Pass |
 | 10. WK1/2 DFS profiles & home dir | Show backed-up dirs | Dirs in backup forlder |  |  |
 | 11. Ansible install APT package | Test Ubuntu download | Ubuntu download downloads |  |  |
 | 12. Ansible install yum package | Test centos download | Centos download downloads |  |  |
